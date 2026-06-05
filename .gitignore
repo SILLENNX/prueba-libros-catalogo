@@ -1,0 +1,22 @@
+# --- LARAVEL BACKEND CRUCIAL ---
+backend P/.env
+backend P/.env.backup
+backend P/vendor/
+backend P/bootstrap/cache/*
+backend P/storage/*.key
+backend P/storage/framework/cache/data/*
+backend P/storage/framework/sessions/*
+backend P/storage/framework/testing/*
+backend P/storage/framework/views/*
+
+# --- VUE.JS FRONTEND CRUCIAL ---
+frontend P/node_modules/
+frontend P/dist/
+frontend P/.env.local
+frontend P/.env.*.local
+
+# --- SISTEMA OPERATIVO E IDEs ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
